@@ -1,0 +1,20 @@
+{
+  "name": "solace_pubsubplus",
+  "package": "solace-pubsubplus",
+  "version": "1.0.0",
+  "title": "مكتبة solace_pubsubplus — مكتبة solace للغة APL للغة APL",
+  "description": "مكتبة solace للغة APL. كلمات عربية للغة APL تلف حزمة solace.",
+  "entry": "solace_pubsubplus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "solace-pubsubplus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "solace_pubsubplus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-solace_pubsubplus"
+}
